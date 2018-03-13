@@ -3,7 +3,7 @@ Welcome to the ****shumblr**** wiki!
 https://github.com/saeromCho/shumblr/issues/1
 npm 프로젝트를 만들어요 #1
 
-
+******************************************************************************************************************
 
 npm : node package manager.
 - 가장 핵심은 누군가가 짜놓은 코드를 가져다가 쓸 수 있다는 것. 
