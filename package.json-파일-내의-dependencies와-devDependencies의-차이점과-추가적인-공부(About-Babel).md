@@ -30,5 +30,6 @@ React를 사용하는 우리는 React에서 적용되는 문법인 JSX를 사용
 * 추가적으로 compiling과 transfiling의 차이를 공부해볼게요.*
 
 
+## JB's comment
 
-Comment : *어떤 라이브러리가 프로젝트의 컴파일(빌드) 타임에 필요하면 devDependencies에 넣고, 런타임에도 계속 쓰이는 것이면 dependencies에 넣어야 합니다.*
+*어떤 라이브러리가 프로젝트의 컴파일(빌드) 타임에 필요하면 devDependencies에 넣고, 런타임에도 계속 쓰이는 것이면 dependencies에 넣어야 합니다.*
