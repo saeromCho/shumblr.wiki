@@ -19,7 +19,7 @@ npm : node package manager.
 ## comment
 npm과 package (혹은 모듈), 두가지의 개념을 명확히 구분해서 다시 적어 주세요. 두개를 구분해서 정리하다보면 위의 질문들이 좀 해결될 수 있을 것 같습니다.
 
------
+---
 rom's ## comment
 
 [npm과 package(혹은 모듈)의 차이점]
