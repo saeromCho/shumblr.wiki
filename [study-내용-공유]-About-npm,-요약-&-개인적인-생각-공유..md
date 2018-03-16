@@ -16,11 +16,11 @@ npm : node package manager.
 - 즉, 우리가 shumblr에서 사용될 기술스펙들이 모아져있는 npm을 작성한 뒤 게시하면, 다른 사람들은 이 npm을 다운받음으로서 쉽게 shumblr에서 사용되는 기술스택의 세팅을 끝낼 수 있다!
 
 ---
-## comment
+## Comment
 npm과 package (혹은 모듈), 두가지의 개념을 명확히 구분해서 다시 적어 주세요. 두개를 구분해서 정리하다보면 위의 질문들이 좀 해결될 수 있을 것 같습니다.
 
 ---
-## comment by rom
+## _comment by rom_
 
 [npm과 package(혹은 모듈)의 차이점]
 
